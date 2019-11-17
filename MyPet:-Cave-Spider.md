@@ -3,7 +3,7 @@ Lurking in the shadows, ready to strike. The cave spider is an elusive pet that 
 
 # How to Obtain
 
-To get a pet Cave Spider, you must be at least Mining Level 70 in McMMO.
+To get a pet Cave Spider, you must be at least Mining Level 70 in McMMO, and at least level 15 in McMMO Alchemy.
 
 The Cave Spider you wish to tame must be under 10% of its HP.
 
