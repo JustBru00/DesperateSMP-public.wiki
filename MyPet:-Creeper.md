@@ -44,3 +44,10 @@ Chance: 10%
 Levels: 30, 70
 Chance: 5%
 Damage: +10
+
+### Heal Skill:
+Every 10 levels, ending at level 100
+Heal every 5 Sec
+
+Added Health: +1
+
