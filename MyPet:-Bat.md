@@ -11,11 +11,11 @@ From there you need to right-click the bat with a lead. However, this only has a
 
 # Bat Stats
 
-Starting Hp: 5
-Speed: 0.3
-Food: Spider Eye
-Leash Item: Lead.
-CanGlide: True.
+* Starting Hp: 5
+* Speed: 0.3
+* Food: Spider Eye
+* Leash Item: Lead.
+* CanGlide: True.
 
 # Bat Skills
 
