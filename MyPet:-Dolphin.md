@@ -1,5 +1,5 @@
 # Description
-The miners loyal pet, this bat will sacrifice its life to save you and will always be by your side in the deep darkness.
+CAW CAW
 
 # How to Obtain
 
