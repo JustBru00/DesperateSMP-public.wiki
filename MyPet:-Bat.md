@@ -7,7 +7,7 @@ To get a pet bat, you must be at least Mining Level 50 in McMMO.
 
 The bat you wish to tame must be under 10% of its HP.
 
-From there you need to right-click the bat with a lead. However, this only has a 25% chance of succeeding, and will consume the lead regardless of success.
+From there you need to right-click the bat with a lead. However, this only has a 25% chance of succeeding. On success, the lead will be consumed.
 
 # Bat Stats
 
