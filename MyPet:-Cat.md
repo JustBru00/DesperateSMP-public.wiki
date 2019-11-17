@@ -25,7 +25,7 @@ Each level grants the Cats inventory with one more row, which can be accessed wi
 ### Beacon Skill:
 Level: 20
 
-Each level extends the bats beacon effects, and increases the level of the potion effect. This skills control GUI can be accessed with /petbeacon (This skill won't work before the cat is level 20.)
+Each level extends the cats beacon effects, and increases the level of the potion effect. This skills control GUI can be accessed with /petbeacon (This skill won't work before the cat is level 20.)
 
 Beacon Effects:
 * Regeneration
