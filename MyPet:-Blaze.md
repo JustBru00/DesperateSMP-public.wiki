@@ -51,3 +51,13 @@ Every 10 level, ending at level 100
 
 Health: +2 extra health
 
+### Ranged Skill:
+Every 10 levels, starting at level 10, ending at level 100
+
+Damage: +3
+
+Rate of fire: +1 x 50ms delay = shots/second
+
+Projectile: Fireball
+
+
