@@ -19,5 +19,39 @@ From there you need to right-click the Slime with a lead. However, On success, t
 
 # Slime Skills
 
-Basic Combat
+### Behavior Skill:
+10, 20, 30.
+
+Unlock more as you go along.
+
+### Damage Skill: Every 5 level, ending at level 100
+
+Damage: +2
+
+### Heal Skill: 
+Every level, ending at level 100
+Heal every: +5
+
+Added Health: +5
+
+### Life Skill:
+Every 5 level, ending at level 100
+
+Health: +3
+
+### Ride Skill:
+Level: 1
+
+Ride Speed: +0
+
+Jump Height: +20 blocks
+
+### Slow Skill
+0, to 100
+
+Chance: +1
+
+Length: +1
+
+
 
