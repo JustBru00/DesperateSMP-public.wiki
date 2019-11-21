@@ -1,23 +1,54 @@
 # Description
-Condensed, living lava.
+So bouncy! and fiery!
 
 # How to Obtain
 
-To get a pet MagmaCube, you must be at least Unarmed Level 10 in McMMO.
+To get a pet slime, you must be at least Acrobatics level 40 in McMMO
 
-The MagmaCube you wish to tame must be under 10% of its HP.
+The Slime you wish to tame must be under 10% of its HP.
 
-From there you need to right-click the bat with a bucket of lava. However, this only has a 10% chance of succeeding. On success, the bucket will be consumed.
+From there you need to right-click the Slime with a lead. However, On success, the lead will be consumed.
 
-# MagmaCube Stats
+# Slime Stats
 
-* Starting Hp: 18
+* Starting Hp: 20
 * Speed: 0.3
-* Food: Redstone
-* Leash Item: Lava Bucket
-* CanGlide: false
+* Food: sugar
+* Leash Item: Lead.
+* CanGlide: False
 
-# MagmaCube Skills
+# Slime Skills
 
-Basic Combat
+### Behavior Skill:
+10, 20, 30.
 
+Unlock more as you go along.
+
+### Damage Skill: Every 5 level, ending at level 100
+
+Damage: +2
+
+### Heal Skill: 
+Every level, ending at level 100
+Heal every: +5
+
+Added Health: +5
+
+### Life Skill:
+Every 5 level, ending at level 100
+
+Health: +3
+
+### Ride Skill:
+Level: 1
+
+Ride Speed: +0
+
+Jump Height: +20 blocks
+
+### Fire Skill:
+0, to 100
+
+Chance: +1
+
+Length: +1
